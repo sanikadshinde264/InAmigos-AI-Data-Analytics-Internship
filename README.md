@@ -81,7 +81,7 @@ InAmigos-AI-Data-Analytics-Internship/
     └── Sanika_Deepak_Shinde_InAmigos_Foundation_Internship_Offer_Letter.pdf
     └── Sanika_Shinde_InAmigos_Foundation_AI_Data_Analytics_Internship_Certificate.pdf
 
----
+```
 
 ## 📈 Expected Learning Outcomes
 
