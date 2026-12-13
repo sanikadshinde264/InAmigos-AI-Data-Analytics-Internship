@@ -77,10 +77,8 @@ InAmigos-AI-Data-Analytics-Internship/
 │   ├── Task-2/
 │   └── Task-3/
 └── Certificates/
-    └── Internship-Certificate.pdf   
-```
-
-*This structure will be updated as assignments, projects and certificates are added.*
+    └── Sanika_Deepak_Shinde_InAmigos_Foundation_Internship_Offer_Letter.pdf
+    └── Sanika_Shinde_InAmigos_Foundation_AI_Data_Analytics_Internship_Certificate.pdf
 
 ---
 
