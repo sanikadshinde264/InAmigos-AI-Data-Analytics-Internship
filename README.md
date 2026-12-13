@@ -58,14 +58,6 @@ Practical assignments that apply Python programming and data analysis techniques
 
 ---
 
-## 🚀 Projects
-
-Practical implementations covering Python-based projects, data analysis, AI and Machine Learning concepts, and data visualization.
-
-📂 [Explore Projects](Projects/)
-
----
-
 ## 📜 Internship Certificate
 
 The certificate will be added after successful completion of the internship.
@@ -84,10 +76,8 @@ InAmigos-AI-Data-Analytics-Internship/
 │   ├── Task-1/
 │   ├── Task-2/
 │   └── Task-3/
-├── Projects/
-│   └── Project-Files/
 └── Certificates/
-    └── Internship-Certificate.pdf   (to be added)
+    └── Internship-Certificate.pdf   
 ```
 
 *This structure will be updated as assignments, projects and certificates are added.*
